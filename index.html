@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Введение в JavaScript · Долгополов Олег</title>
+  <script src="script.js" defer></script>
+  <style>
+    body { margin: 0; background: #f5f5ee; color: #172f32; font: 17px/1.5 system-ui, sans-serif; }
+    main { max-width: 860px; margin: auto; padding: 5vh 5%; }
+    header { border-bottom: 2px solid; }
+    mark { background: #ffde54; padding: 5px 10px; font: bold 16px monospace; }
+    h1 { font-size: clamp(30px,5vw,52px); line-height: 1.1; letter-spacing: -.04em; }
+    h2 { font-size: 22px; }
+    form, .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: 20px; }
+    form { margin: 26px 0; }
+    input { box-sizing: border-box; width: 100%; padding: 10px; border: 1px solid #728787; border-radius: 6px; font: inherit; margin-top: 6px; }
+    section { padding: 0 20px 20px; background: white; border-radius: 10px; overflow-wrap: anywhere; }
+    pre { white-space: pre-wrap; color: #00675f; font: 16px/1.75 monospace; margin: 0; }
+    output { display: block; font-weight: bold; color: #00675f; }
+    footer { margin-top: 30px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <mark>JS / 07</mark>
+    <h1>Введение в JavaScript</h1>
+    <p>Долгополов Олег · ПИз-231</p>
+  </header>
+  <form id="values">
+    <label>Число a<input id="first" type="number" step="any" value="12" required></label>
+    <label>Число b<input id="second" type="number" step="any" value="5" required></label>
+    <label>Строка<input id="word" value="Привет, JavaScript!" maxlength="100"></label>
+  </form>
+  <div class="grid" aria-live="polite">
+    <section><h2>Арифметика</h2><pre id="math"></pre></section>
+    <section><h2>Регистр строки</h2><pre id="letters"></pre></section>
+  </div>
+  <h2>Дополнительные задания</h2>
+  <div class="grid">
+    <section><h3>1. Прямоугольник</h3>Найдите площадь и периметр прямоугольника со сторонами a и b.<output id="rectangle"></output></section>
+    <section><h3>2. Команды</h3>Разделите a студентов на команды по b человек. Сколько полных команд получится и сколько человек останется?<output id="teams"></output></section>
+  </div>
+  <footer>Меняйте значения в полях. Результаты также видны в консоли браузера (F12 → Console).</footer>
+</main>
+</body>
+</html>
